@@ -1,0 +1,6 @@
+{
+  "name": "Aura AI",
+  "description": "A modern, personalized AI companion supporting multimodal chat, vision analysis, voice interaction, and synced personal memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Aura AI</string>
+    <string name="nav_chat">Assistant</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_history">History</string>
+    <string name="nav_memory">Memory</string>
+
+    <string name="chat_new_chat">New Chat</string>
+    <string name="chat_greeting_title">How can I help you today?</string>
+    <string name="chat_greeting_subtitle">Write, code, translate, analyze images, or brainstorm — powered by live Gemini &amp; your cloud memory.</string>
+    <string name="chat_input_hint">Ask Aura anything…</string>
+    <string name="chat_attach_photo">Attach photo</string>
+    <string name="chat_voice_input">Voice input</string>
+    <string name="chat_send">Send message</string>
+    <string name="chat_stop">Stop generating</string>
+    <string name="chat_copy">Copy response</string>
+    <string name="chat_speak">Read aloud</string>
+    <string name="chat_stop_speaking">Stop speaking</string>
+    <string name="chat_regenerate">Regenerate</string>
+    <string name="chat_copied_toast">Copied to clipboard</string>
+    <string name="chat_voice_unavailable">Voice recognition is not available on this device.</string>
+    <string name="chat_remove_image">Remove attached image</string>
+    <string name="chat_attached_image_desc">Attached image preview</string>
+
+    <string name="studio_title">Aura Studio</string>
+    <string name="studio_subtitle">Live Gemini Vision, Image Studio &amp; smart workflows</string>
+    <string name="studio_vision_title">Vision Photo Analyzer</string>
+    <string name="studio_vision_desc">Pick any photo to extract insights, summarize text, or ask questions.</string>
+    <string name="studio_vision_pick">Pick Photo</string>
+    <string name="studio_vision_ask_hint">What would you like to know about this image?</string>
+    <string name="studio_vision_analyze">Analyze Image</string>
+
+    <string name="studio_image_gen_title">AI Image Generator</string>
+    <string name="studio_image_gen_desc">Create original artwork with Gemini Nano Banana 2.1.</string>
+    <string name="studio_image_gen_hint">Describe an image to create…</string>
+    <string name="studio_image_gen_button">Generate Image</string>
+
+    <string name="studio_quick_tools_header">Smart Action Templates</string>
+    <string name="studio_run_tool">Run Tool</string>
+    <string name="studio_open_in_chat">Continue in Chat</string>
+
+    <string name="history_title">Conversations</string>
+    <string name="history_search_hint">Search chats…</string>
+    <string name="history_pinned">Pinned</string>
+    <string name="history_recent">Recent</string>
+    <string name="history_empty_title">No saved chats yet</string>
+    <string name="history_empty_subtitle">Start a conversation in Assistant and it will sync to your account.</string>
+    <string name="history_pin">Pin chat</string>
+    <string name="history_unpin">Unpin chat</string>
+    <string name="history_delete">Delete chat</string>
+
+    <string name="memory_title">Memory &amp; Account</string>
+    <string name="memory_profile_title">Personalize Aura</string>
+    <string name="memory_name_label">Your Name</string>
+    <string name="memory_vault_title">Personal Memory Vault</string>
+    <string name="memory_vault_subtitle">Facts Aura remembers across sessions to tailor every reply.</string>
+    <string name="memory_add_hint">e.g., I love clean Kotlin code and replies in Bengali…</string>
+    <string name="memory_add_button">Save Memory</string>
+    <string name="memory_empty">No personal memories saved yet. Add your interests, role, or preferred style.</string>
+    <string name="memory_delete">Delete memory</string>
+
+    <string name="settings_appearance">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Obsidian Dark</string>
+    <string name="settings_theme_light">Porcelain Light</string>
+    <string name="settings_language">Reply Language</string>
+    <string name="settings_lang_bilingual">BN + EN</string>
+    <string name="settings_lang_bengali">বাংলা</string>
+    <string name="settings_lang_english">English</string>
+    <string name="settings_voice_auto">Auto-read replies aloud</string>
+    <string name="settings_ai_engine_title">Firebase AI &amp; Cloud Sync Active</string>
+    <string name="settings_ai_engine_desc">Connected to live Gemini models via Firebase AI Logic with App Check and cloud-synced Firestore history.</string>
+    <string name="settings_sign_out">Sign Out</string>
+</resources>
